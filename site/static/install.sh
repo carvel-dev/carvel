@@ -46,7 +46,7 @@ install() {
     kapp_checksum=a9193ea7251f309082fe32f4763689ddc04cee5e00d5a61d6a9fe5ae99b23d9a
     kwt_checksum=ea9e6eb76b203799d9f0d3177ac32b9d1d8e531bae363141dfe7030cb6e53a88
     vendir_checksum=01d5009eef5ccd074b29acaf4d6037ac8e02849f55fc409e7e020cb75da60eec
-    kctrl_checksum=5b761d9d85e10bbc04437aeb38a76d25fdb7dd0482c108914e5d34a99b7edc3a
+    kctrl_checksum=4d2dcef3b58f2110ca2dc57263531a48066f2896fe6d18cbfd0ad7d645b20141
   else
     binary_type=linux-amd64
     
@@ -56,7 +56,7 @@ install() {
     kapp_checksum=b115e720875b6cb660922bfc7b5f29cc63a70e2847b457d0c8c7dc435130d1eb
     kwt_checksum=1022483a8b59fe238e782a9138f1fee6ca61ecf7ccd1e5f0d98e95c56df94d87
     vendir_checksum=9d1099f48f04882a716934178bb9ba8f2373c96b0bea536540106757bc4081e3
-    kctrl_checksum=d16742b9f893063ec5a44d0ad706f3f959411df45f513f5b865984695b16b748
+    kctrl_checksum=cd04c0bb61e227dca7689640d7b2462b78967fd293d421d750a6581a4d081684
   fi
 
   echo "Installing ${binary_type} binaries..."
@@ -105,11 +105,11 @@ install() {
   echo "Installed ${dst_dir}/vendir v0.47.0"
   
   echo "Installing kctrl..."
-  $dl_bin https://github.com/carvel-dev/kapp-controller/releases/download/v0.61.1/kctrl-${binary_type} > /tmp/kctrl
+  $dl_bin https://github.com/carvel-dev/kapp-controller/releases/download/v0.61.2/kctrl-${binary_type} > /tmp/kctrl
   echo "${kctrl_checksum}  /tmp/kctrl" | $CHECKSUM_CMD -c -
   mv /tmp/kctrl ${dst_dir}/kctrl
   chmod +x ${dst_dir}/kctrl
-  echo "Installed ${dst_dir}/kctrl v0.61.1"
+  echo "Installed ${dst_dir}/kctrl v0.61.2"
   
 }
 
