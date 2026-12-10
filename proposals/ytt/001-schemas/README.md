@@ -1477,7 +1477,7 @@ Array examples:
 
 ```yaml
 service:
-  #@schema/doc "List of IP addresses at which the Prometheus server service is available. Ref: https://kubernetes.io/docs/user-guide/services/#external-ips"
+  #@schema/doc "List of IP addresses at which the Prometheus server service is available. Ref: https://kubernetes.io/docs/concepts/services-networking/service/#external-ips"
   externalIPs:
   #@schema/validate format="ip"
   - ""
