@@ -417,7 +417,7 @@ apiVersion: packaging.carvel.dev/v1alpha1
 kind: PackageInstall
 metadata:
   annotations:
-    packaging.carvel.dev/ignore-kubernetes-version-selection: true
+    packaging.carvel.dev/ignore-kubernetes-version-selection: "true"
 ```
 
 When the `ignore-kubernetes-version-selection` annotation is present on the PackageInstall, kapp-controller will
@@ -456,7 +456,7 @@ apiVersion: packaging.carvel.dev/v1alpha1
 kind: PackageInstall
 metadata:
   annotations:
-    packaging.carvel.dev/ignore-kapp-controller-version-selection: true
+    packaging.carvel.dev/ignore-kapp-controller-version-selection: "true"
 ```
 
 When the `ignore-kapp-controller-version-selection` annotation is present on the PackageInstall, kapp-controller will
